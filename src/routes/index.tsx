@@ -174,14 +174,14 @@ function Dashboard() {
             ].map(({ label, value, display, icon: Icon, color, bg }) => (
               <div
                 key={label}
-                className="flex flex-col rounded-2xl p-3 sm:p-4"
+                className="flex flex-col rounded-2xl p-2.5 sm:p-4"
                 style={{ background: bg, border: `1px solid ${color}22` }}
               >
                 {Icon && (
-                  <Icon size={14} strokeWidth={2} style={{ color }} className="mb-2" />
+                  <Icon size={13} strokeWidth={2} style={{ color }} className="mb-1.5" />
                 )}
-                <p className="text-[11px] font-semibold text-(--sea-ink-soft) mb-0.5">{label}</p>
-                <p className="text-sm font-bold tabular-nums sm:text-base" style={{ color }}>
+                <p className="text-[10px] font-semibold text-(--sea-ink-soft) mb-0.5 leading-tight">{label}</p>
+                <p className="text-xs font-bold tabular-nums sm:text-sm truncate" style={{ color }}>
                   {display ?? formatCurrency(value!)}
                 </p>
               </div>

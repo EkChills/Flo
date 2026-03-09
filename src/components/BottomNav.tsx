@@ -57,9 +57,6 @@ export default function BottomNav({ onAddClick }: BottomNavProps) {
         </div>
 
         <NavItem to="/budgets" icon={<Target size={20} strokeWidth={1.75} />} label="Budgets" />
-
-        {/* Spacer to balance the 5-slot layout */}
-        <div className="flex-1" />
       </div>
     </nav>
   )

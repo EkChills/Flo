@@ -2,6 +2,8 @@
 
 A clean, premium personal finance tracker. Track income and expenses, set monthly budgets, and get a clear picture of your financial health — all stored locally in your browser.
 
+**Live demo:** https://flo-mauve.vercel.app/
+**Source code:** https://github.com/EkChills/Flo
 
 ---
 
