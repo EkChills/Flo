@@ -12,7 +12,7 @@ function NavItem({ to, icon, label }: { to: string; icon: React.ReactNode; label
   return (
     <Link
       to={to}
-      className={`flex flex-1 flex-col items-center gap-1 py-3 transition-colors ${
+      className={`flex flex-1 flex-col items-center gap-1 pt-2 pb-1 transition-colors ${
         isActive ? 'text-(--lagoon-deep)' : 'text-(--sea-ink-soft)'
       }`}
     >
@@ -44,7 +44,7 @@ export default function BottomNav({ onAddClick }: BottomNavProps) {
         <NavItem to="/transactions" icon={<List size={20} strokeWidth={1.75} />} label="Transactions" />
 
         {/* Center FAB */}
-        <div className="flex flex-1 flex-col items-center py-2">
+        <div className="flex flex-1 flex-col items-center pt-2 pb-1">
           <button
             onClick={onAddClick}
             className="flex h-12 w-12 items-center justify-center rounded-2xl text-white transition-all duration-200 active:scale-95"
